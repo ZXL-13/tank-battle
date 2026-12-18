@@ -549,6 +549,8 @@
     bricks = [];
     for (let r = 0; r < ROWS; r++) {
       terrain.push(new Array(COLS).fill(EMPTY));
+    }
+    for (let r = 0; r < GRID; r++) {
       bricks.push(new Array(GRID).fill(false));
     }
     for (let r = 0; r < ROWS; r++) {
